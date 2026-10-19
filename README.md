@@ -1,3 +1,7 @@
+# Deprecated
+
+This project has been superceded by the more generalised implementation at https://github.com/mrmachine/esp32-remote
+
 # XGIMI Titan Noir Max remote on an M5Stack Atom Lite
 
 This project turns an M5Stack Atom Lite into a Wi-Fi-connected Bluetooth remote
